@@ -1,0 +1,42 @@
+{
+  "name": "@mingyu-universe/template-web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && npx vercel alias set $VERCEL_URL dev-mingyu-universe-template-web.vercel.app --token=$VERCEL_TOKEN",
+    "start": "next start",
+    "lint": "eslint",
+    "generate:types": "payload generate:types",
+    "generate:importmap": "payload generate:importmap"
+  },
+  "dependencies": {
+    "@mingyu-universe/core-config": "workspace:*",
+    "@payloadcms/db-postgres": "^3.77.0",
+    "@payloadcms/next": "^3.77.0",
+    "@payloadcms/richtext-lexical": "^3.77.0",
+    "@payloadcms/storage-s3": "^3.77.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.0",
+    "graphql": "^16.8.1",
+    "lucide-react": "^0.474.0",
+    "next": "15.4.11",
+    "next-auth": "5.0.0-beta.30",
+    "payload": "^3.77.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "sharp": "^0.33.0",
+    "tailwind-merge": "^3.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.4",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.11",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

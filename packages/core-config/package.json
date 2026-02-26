@@ -1,0 +1,11 @@
+{
+  "name": "@mingyu-universe/core-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs",
+    "./db": "./db.mjs",
+    "./storage": "./storage.mjs"
+  }
+}
